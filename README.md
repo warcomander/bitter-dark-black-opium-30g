@@ -10,6 +10,7 @@ Entry for the [Kitchen Perfumery: An Inspired-by Black Opium Recipe](https://mak
 oils, unsweetened black coffee absolute leading vanilla at 1.55:1) to
 `/output/entry.txt`. Inspired by the published notes of Black Opium — black
 coffee, vanilla, jasmine, orange blossom, pear, pink pepper, patchouli and
-cedar — not the house formula.
+cedar — not the house formula. The coffee stays dark and bitter in front;
+vanilla is warmth underneath, never a sweet cafe drink.
 
 Run: `python3 main.py`
